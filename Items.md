@@ -1,0 +1,1 @@
+Guardian Expansion adds an abundance of new items, from tools to new armour, and even custom weapons! Armour sets feature an upgrade progression system using the smithing table. Armour sets also provide a full set bonus, which grant you status effect buffs to make your time in the ocean easier.

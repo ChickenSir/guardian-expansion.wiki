@@ -74,6 +74,6 @@ Elder Prismarine Shards have a rare chance of dropping from Elder Guardians. It 
 
 Ocean Upgrade Templates are used to upgrade Prismarine and Guardian Armor. It is crafted with 4 Prismarine Shards and 1 Diamond.
 
-## Guardian Beam
+## Guardian Staff
 
-## Elder Guardian Beam
+## Elder Guardian Staff

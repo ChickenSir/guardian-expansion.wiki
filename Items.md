@@ -16,10 +16,13 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 ![prismarine_hoe](https://github.com/user-attachments/assets/38b64068-9957-4daf-8cd8-030818918e44)
 
 ## Prismarine Armor
+![prismarine_armor_render](https://github.com/user-attachments/assets/42a04671-a06e-4cc4-8cb6-7796feac9565)
 
 ## Guardian Armor
+![guardian_armor_render](https://github.com/user-attachments/assets/df2019ec-5a0c-4d2c-8478-24e2e2995154)
 
 ## Elder Guardian Armor
+![elder_guardian_armor_render](https://github.com/user-attachments/assets/b1e6a2d1-90e3-477b-b689-3dcf087d10f0)
 
 ## Elder Prismarine Shard
 ![elder_prismarine_shard](https://github.com/user-attachments/assets/3ac223b9-60ac-4077-ab57-38cc53e9b8b9)

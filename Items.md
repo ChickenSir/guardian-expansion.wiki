@@ -75,7 +75,11 @@ Elder Prismarine Shards have a rare chance of dropping from Elder Guardians. It 
 Ocean Upgrade Templates are used to upgrade Prismarine and Guardian Armor. It is crafted with 4 Prismarine Shards and 1 Diamond.
 
 ## Guardian Staff
-![guardian_staff_render](https://github.com/user-attachments/assets/a65b0384-d7ba-40f0-b453-4b6ae5f48b3c)
+![guardian_staff_render](https://github.com/user-attachments/assets/a65b0384-d7ba-40f0-b453-4b6ae5f48b3c) <br>
+
+The Guardian Staff is a powerful ranged weapon that shoots an orb of water that deals extra damage to Guardians and Elder Guardians. The weapon is unbreakable. However, after 50 uses it will need to recharge for 15 seconds before it can be used again.
 
 ## Elder Guardian Staff
-![elder_guardian_staff_render](https://github.com/user-attachments/assets/820d9ea9-5714-4660-876f-216ea5e52acf)
+![elder_guardian_staff_render](https://github.com/user-attachments/assets/820d9ea9-5714-4660-876f-216ea5e52acf) <br>
+
+The Elder Guardian Staff is much like the Guardian Staff, dealing extra damage against Guardians and Elder Guardians and also being unbreakable. The Elder Guardian Staff has 100 uses, and has a recharge time of 30 seconds. It also has a higher damage output than the Guardian Staff.

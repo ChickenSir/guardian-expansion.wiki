@@ -31,7 +31,7 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 ## Prismarine Armor
 ![prismarine_armor_render](https://github.com/user-attachments/assets/42a04671-a06e-4cc4-8cb6-7796feac9565)
 - 17 Total Defense
-- 5 Knockback Resistance Per Piece
+- 1 Knockback Resistance Per Piece
 - Durability
     - Helmet: 240
     - Chestplate: 375
@@ -43,7 +43,7 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 ![guardian_armor_render](https://github.com/user-attachments/assets/df2019ec-5a0c-4d2c-8478-24e2e2995154)
 - 18 Total Defense
 - 4 Armor Toughness Per Piece
-- 10 Knockback Resistance Per Piece
+- 2 Knockback Resistance Per Piece
 - Durability
     - Helmet: 320
     - Chestplate: 500
@@ -55,7 +55,7 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 ![elder_guardian_armor_render](https://github.com/user-attachments/assets/b1e6a2d1-90e3-477b-b689-3dcf087d10f0)
 - 20 Defense
 - 2.5 Armor Toughness Per Piece
-- 10 Knockback Resistance Per Piece
+- 3 Knockback Resistance Per Piece
 - Durability
     - Helmet: 384
     - Chestplate: 600

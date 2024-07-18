@@ -10,8 +10,9 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 ![prismarine_pickaxe](https://github.com/user-attachments/assets/c497501e-e9f2-4b61-bff2-bf78299930ef)
 - 4.5 Attack Damage
 - 1.8 Attack Speed
-- Mining Level
+- ![diamond_pickaxe](https://github.com/user-attachments/assets/e21c9731-f2e8-4fcc-8a4f-a18efbd4ec7e) Mining Level
 - 550 Durability
+
 
 ## Prismarine Axe
 ![prismarine_axe](https://github.com/user-attachments/assets/954e5b5e-3d21-4303-aae6-fdd9cf81d488)
@@ -64,10 +65,14 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 - Full Set Bonus: Unlimited Water Breathing, Faster Underwater Movement Speed
 
 ## Elder Prismarine Shard
-![elder_prismarine_shard](https://github.com/user-attachments/assets/3ac223b9-60ac-4077-ab57-38cc53e9b8b9)
+![elder_prismarine_shard](https://github.com/user-attachments/assets/3ac223b9-60ac-4077-ab57-38cc53e9b8b9) <br>
+
+Elder Prismarine Shards have a rare chance of dropping from Elder Guardians. It is used to upgrade Guardian armor to Elder Guardian Armor, as well as creating the Prismarine Converter.
 
 ## Ocean Upgrade Template
-![ocean_upgrade_template](https://github.com/user-attachments/assets/60c0e96a-7319-4715-8975-46d1103e97db)
+![ocean_upgrade_template](https://github.com/user-attachments/assets/60c0e96a-7319-4715-8975-46d1103e97db) <br>
+
+Ocean Upgrade Templates are used to upgrade Prismarine and Guardian Armor. It is crafted with 4 Prismarine Shards and 1 Diamond.
 
 ## Guardian Beam
 

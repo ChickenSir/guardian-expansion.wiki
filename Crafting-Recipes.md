@@ -18,6 +18,7 @@
 ![prismarine_shovel_recipe](https://github.com/user-attachments/assets/2f1101fc-4ecc-45f2-8f23-c55d07c06e1d)
 
 ## Prismarine Hoe
+![prismarine_hoe_recipe](https://github.com/user-attachments/assets/93f5d6e7-1800-4ed9-8f9d-cdf67dd37e64)
 
 ## Prismarine Helmet
 ![prismarine_helmet_recipe](https://github.com/user-attachments/assets/10b87cf4-559d-41b8-af4e-9ceedfc77a71)

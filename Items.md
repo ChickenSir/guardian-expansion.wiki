@@ -10,7 +10,7 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 ![prismarine_pickaxe](https://github.com/user-attachments/assets/c497501e-e9f2-4b61-bff2-bf78299930ef)
 - 4.5 Attack Damage
 - 1.8 Attack Speed
-- ![diamond_pickaxe](https://github.com/user-attachments/assets/e21c9731-f2e8-4fcc-8a4f-a18efbd4ec7e) Mining Level
+- ![iron_pickaxe](https://github.com/user-attachments/assets/9c1402b2-5e82-478c-8caf-1a2945f1271f) Mining Level
 - 550 Durability
 
 
@@ -54,7 +54,7 @@ Guardian Expansion adds an abundance of new items, from tools to new armour, and
 
 ## Elder Guardian Armor
 ![elder_guardian_armor_render](https://github.com/user-attachments/assets/b1e6a2d1-90e3-477b-b689-3dcf087d10f0)
-- 20 Defense
+- 20 Total Defense
 - 2.5 Armor Toughness Per Piece
 - 3 Knockback Resistance Per Piece
 - Durability
